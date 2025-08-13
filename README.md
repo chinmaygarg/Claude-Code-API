@@ -12,6 +12,12 @@ A simple Python wrapper for calling Claude CLI and getting responses programmati
 - Easy integration into Python applications
 - Command-line interface included
 
+## 📖 Documentation
+
+- **[📚 Comprehensive User Guide](USER_GUIDE.md)** - Complete guide with examples, best practices, and advanced usage patterns
+- **[🎯 Quick Start](#usage)** - Basic usage examples below
+- **[🚀 Interactive Examples](#command-line-usage)** - Try the examples with `python3 run_example.py`
+
 ## Installation
 
 1. Make sure Claude CLI is installed and available in your PATH
