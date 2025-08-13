@@ -1,0 +1,3 @@
+# Requirements for examples
+flask>=2.0.0  # For web_app.py
+# All other examples use only Python standard library
